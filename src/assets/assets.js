@@ -9,6 +9,7 @@ import noodles from './noodles.png'
 import sweet from './sweet.png'
 import app_store from './app_store.png'
 import google_store from './google_store.png'
+import burger from './burger.png'
 // import cross_icon from './cross_icon.png'
 // import search_icon from './search_icon.png'
 
@@ -20,7 +21,8 @@ export const menu_list = [
     {menu_name:"Cake", menu_image:cake},
     {menu_name:"Pure Veg", menu_image:pureveg},
     {menu_name:"Pasta", menu_image:pasta},
-    {menu_name:"Noodles", menu_image:noodles}
+    {menu_name:"Noodles", menu_image:noodles},
+    {menu_name:"Bruger", menu_image:burger}
 ]
 
 import rating_stars from './rating_stars.png'
